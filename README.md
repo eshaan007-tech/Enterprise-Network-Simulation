@@ -4,7 +4,7 @@ A multi-office enterprise network simulation designed to demonstrate hierarchica
 
 ## Network Topology
 
-![Enterprise Network Topology](./Enterprise%20Network%20Design%281%29.webp)
+![Enterprise Network Design](./Enterprise%20Network%20Design.png)
 
 ## Project Overview
 
